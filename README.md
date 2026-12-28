@@ -2,7 +2,7 @@
 
 Find a patcher for your Skyrim Special Edition load order. Each project has its own repository with supported mod versions, author links, setup instructions and known limits.
 
-[Browse all 14 projects on GitHub](https://github.com/stars/ShadowPandah/lists/skyrim-synthesis-patchers) · [Download Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases) · [Synthesis documentation](https://mutagen-modding.github.io/Synthesis/)
+[Browse all 15 projects on GitHub](https://github.com/stars/ShadowPandah/lists/skyrim-synthesis-patchers) · [Download Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases) · [Synthesis documentation](https://mutagen-modding.github.io/Synthesis/)
 
 ## Start here
 
@@ -28,6 +28,12 @@ Find a patcher for your Skyrim Special Edition load order. Each project has its 
 | [Hearthlight](https://github.com/ShadowPandah/Hearthlight) | Recover Lux lighting in JK’s Sleeping Giant Inn. | The whole interior cell header is copied. Review ownership and water settings. |
 | [Stone and Soil](https://github.com/ShadowPandah/StoneAndSoil) | Give Northern Roads paving near Whiterun its own texture. | Supply the loose DDS texture described in the guide. |
 | [Hillgrund Accord](https://github.com/ShadowPandah/HillgrundAccord) | Combine Agna’s Hillgrund Survivor dialogue with USSEP conditions and Lux lighting and water. | Requires the listed source files. Competing dialogue changes stop the build. |
+
+## Magic and perks
+
+| Project | When to use it | Check first |
+|---|---|---|
+| [Courage and Care](https://github.com/ShadowPandah/CourageAndCare) | Repair seven healing effects and six Courage checks in Vokriinator Black. | Requires both the Odin and Apocalypse integrations, Path of Sorcery and the compatibility files in the guide. |
 
 ## Crafting and generated records
 
